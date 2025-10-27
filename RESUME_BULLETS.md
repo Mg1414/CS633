@@ -1,0 +1,3 @@
+- Engineered a 3-D MPI domain decomposition for Heston PDE pricing and LOB tensor analytics; overlapped halo exchange with compute to achieve 7–8× speed-up on 8 ranks while keeping pricing error under 1%.
+- Delivered a low-latency quant research toolkit (ADI Heston solver + microstructure feature engine) with Linux CLI workflows, NUMA pinning, and reproducible Git/CI hygiene for CS633 final project.
+- Ran large-scale experiments on PARAM Sanganak (IIT Kanpur) via remote access: Slurm job scripts, OpenMPI across nodes (8–64 ranks), CPU/memory pinning with taskset/numactl, and perf-based profiling to validate p50/p99 latency and scaling efficiency.
